@@ -1,2 +1,2 @@
 # sgt-university
-my name is Nirbhay Jakhar
+my name is Nirbhay Singh
